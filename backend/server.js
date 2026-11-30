@@ -6,12 +6,12 @@ app.use(cors());
 app.use(express.json());
 
 const db = mysql.createConnection({
-  host: 'localhost',
-  user: 'root',
-  password: '',
-  database: 'ucu_lost_found'
+  host: process.env.DB_HOST || 'localhost',
+  user: process.env.DB_USER || 'root',
+  password: process.env.DB_PASSWORD || '',
+  database: process.env.DB_NAME || 'ucu_lost_found',
+  port: process.env.DB_PORT || 3306
 });
-
 app.post('/api/login', (req, res) => {
   const { email, password } = req.body;
   db.query('SELECT * FROM users WHERE email=? AND password=?', [email, password], (err, rows) => {
@@ -68,4 +68,6 @@ app.post('/api/claims/:id/decide', (req, res) => {
   });
 });
 
-app.listen(3000, () => console.log('Server running on http://localhost:3000'));
+app.listen(process.env.PORT || 3000, () => {
+console.log('server running on port ${process.env.PORT || 3000} ');
+});
