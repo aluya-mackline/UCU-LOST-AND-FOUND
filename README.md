@@ -20,7 +20,6 @@ One web app where students report Lost/Found items, search, claim with private e
 
 ## Installation
 1. Clone the repository:
-   git clone https://github.com/aluya-mackline/UCU-LOST-AND-FOUND.git
    cd UCU-LOST-AND-FOUND
 2. Backend:
    cd backend
