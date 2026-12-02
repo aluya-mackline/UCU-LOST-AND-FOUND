@@ -1,7 +1,7 @@
  UCU Campus Lost-and-Found Web App - CSC1202
 
 Repository: https://github.com/aluya-mackline/UCU-LOST-AND-FOUND
-Deployed URL: working local version for demo (not deployed online yet) Live Demo: http://localhost:5173/
+Deployed URL: https://ucu-lost-and-found.netlify.app/
 ## Problem
 At UCU, lost and found items are shared in scattered WhatsApp groups. Okello lost keys with a blue keyring in N5B. Namusoke found them but posted in a different group. There was no shared place to search, claim, or confirm return.
 
@@ -55,9 +55,7 @@ Do NOT commit .env or passwords to GitHub.
 3. Open Chrome: http://localhost:5173/
 
 ## Demo Accounts (Fictional - for assessment)
-- Student: student@ucu.ac.ug / student123
-- Student 2: okello@ucu.ac.ug / okello123
-- Admin: admin@ucu.ac.ug / admin123
+See separate private submission on moodle for student and admin login details
 
 ## Features
 - Register, Login, Logout
