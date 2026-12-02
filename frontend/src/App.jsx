@@ -112,8 +112,6 @@ export default function App() {
             <input style={input} placeholder="Email" value={loginEmail} onChange={(e) => setLoginEmail(e.target.value)} />
             <input style={input} type="password" placeholder="Password" value={loginPass} onChange={(e) => setLoginPass(e.target.value)} />
             <button style={btn} onClick={handleLogin}>Sign In</button>
-            <p>Demo admin: admin@ucu.ac.ug / admin123</p>
-            <p>Demo student: student@ucu.ac.ug / student123</p>
             <button style={{ ...btn, background: "#16a34a", marginTop: 10 }} onClick={() => setPage("register")}>Create Account</button>
           </div>
         ) : (

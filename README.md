@@ -76,4 +76,4 @@ See Final Report Section 4 - 18 tests, 17 Pass, 1 Fail (full phrase search bug)
 - Categories: Keys, Electronics, Books, ID Cards - add Other
 
 ## Author
-Aliya Mackline - UCU CSC1202
+Aluya Mackline - UCU CSC1202
